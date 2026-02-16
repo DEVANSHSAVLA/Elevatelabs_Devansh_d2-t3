@@ -1,0 +1,21 @@
+Order ID,Order Date,Customer Name,City,State,Product Name,Category,Price,Quantity,Total Amount
+1001,2023-01-15,Alice Smith,New York,NY,Laptop,Electronics,1200.00,1,1200.00
+1002,2023-01-16,Bob Jones,Los Angeles,CA,Smartphone,Electronics,800.00,1,800.00
+1003,2023-01-16,Bob Jones,Los Angeles,CA,Headphones,Electronics,150.00,2,300.00
+1004,2023-02-10,Charlie Brown,Chicago,IL,T-Shirt,Clothing,25.00,3,75.00
+1005,2023-02-15,Alice Smith,New York,NY,Coffee Maker,Home,80.00,1,800.00
+1006,2023-03-05,David Lee,Houston,TX,Blender,Home,60.00,1,60.00
+1007,2023-03-10,Eve Davis,Phoenix,AZ,Jeans,Clothing,50.00,2,100.00
+1008,2023-03-12,Alice Smith,New York,NY,T-Shirt,Clothing,25.00,1,25.00
+1009,2023-04-01,Bob Jones,Los Angeles,CA,Laptop,Electronics,1200.00,1,1200.00
+1010,2023-04-05,Charlie Brown,Chicago,IL,Jeans,Clothing,50.00,1,50.00
+1011,2023-04-20,Frank Miller,Seattle,WA,Monitor,Electronics,300.00,2,600.00
+1012,2023-05-01,Grace Wilson,Boston,MA,Keyboard,Electronics,50.00,1,50.00
+1013,2023-05-05,David Lee,Houston,TX,Mouse,Electronics,30.00,1,30.00
+1014,2023-05-10,Eve Davis,Phoenix,AZ,Desk Lamp,Home,40.00,1,40.00
+1015,2023-05-20,Frank Miller,Seattle,WA,Office Chair,Home,150.00,1,150.00
+1016,2023-06-01,Alice Smith,New York,NY,Smartphone,Electronics,800.00,1,800.00
+1017,2023-06-15,Grace Wilson,Boston,MA,Headphones,Electronics,150.00,1,150.00
+1018,2023-07-01,Henry Taylor,Miami,FL,Running Shoes,Clothing,90.00,1,90.00
+1019,2023-07-05,Bob Jones,Los Angeles,CA,Coffee Maker,Home,80.00,1,80.00
+1020,2023-07-10,Charlie Brown,Chicago,IL,Blender,Home,60.00,2,120.00
